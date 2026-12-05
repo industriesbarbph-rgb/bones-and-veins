@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:59:31.658Z",
+  "generatedAt": "2026-12-05T00:59:11.461Z",
   "machine": {
     "name": "BONES & VEINS",
     "subtitle": "BarbPH SEO Health",
@@ -213,7 +213,7 @@
     }
   ],
   "health": {
-    "generatedAt": "2026-12-04T17:59:27.231Z",
+    "generatedAt": "2026-12-05T00:59:09.041Z",
     "source": "BONES & VEINS",
     "status": "complete",
     "reliabilityPolicy": "single network misses never become FAULT; repeated failures are escalated across scheduled runs",
@@ -239,14 +239,14 @@
               "ok": false,
               "status": 404,
               "finalUrl": "https://barbph.com/",
-              "durationMs": 287
+              "durationMs": 177
             }
           ],
           "httpStatus": 404,
           "finalUrl": "https://barbph.com/",
-          "responseTimeMs": 287,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 177,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html",
           "robotsTxtStatus": 404,
           "robotsTxtPresent": false,
@@ -278,14 +278,14 @@
               "ok": false,
               "status": 404,
               "finalUrl": "https://ikl.barbph.com/",
-              "durationMs": 209
+              "durationMs": 111
             }
           ],
           "httpStatus": 404,
           "finalUrl": "https://ikl.barbph.com/",
-          "responseTimeMs": 209,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 111,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html",
           "robotsTxtStatus": 404,
           "robotsTxtPresent": false,
@@ -317,14 +317,14 @@
               "ok": false,
               "status": 404,
               "finalUrl": "https://watchtower.barbph.com/",
-              "durationMs": 286
+              "durationMs": 147
             }
           ],
           "httpStatus": 404,
           "finalUrl": "https://watchtower.barbph.com/",
-          "responseTimeMs": 286,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 147,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html",
           "robotsTxtStatus": 404,
           "robotsTxtPresent": false,
@@ -356,14 +356,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://willwheelreadme.barbph.com/",
-              "durationMs": 657
+              "durationMs": 405
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://willwheelreadme.barbph.com/",
-          "responseTimeMs": 657,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 405,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "WILL WHEEL KPI Dashboard — Origin & Philosophy",
           "description": null,
@@ -404,14 +404,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://janafordemo.barbph.com/",
-              "durationMs": 548
+              "durationMs": 334
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://janafordemo.barbph.com/",
-          "responseTimeMs": 548,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 334,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "Just A Notepad © 2026",
           "description": "Just A Notepad — Your private space. No cloud. No tracking. Yours forever.",
@@ -445,14 +445,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://ourbible.barbph.com/",
-              "durationMs": 521
+              "durationMs": 345
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://ourbible.barbph.com/",
-          "responseTimeMs": 521,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 345,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "The Executive Study Bible — Codex Edition V46",
           "description": null,
@@ -493,14 +493,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://pendantlounge.barbph.com/",
-              "durationMs": 481
+              "durationMs": 371
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://pendantlounge.barbph.com/",
-          "responseTimeMs": 481,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 371,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "Barb's Luxury Pendant Collection",
           "description": null,
@@ -541,14 +541,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://duplitron526.barbph.com/",
-              "durationMs": 508
+              "durationMs": 368
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://duplitron526.barbph.com/",
-          "responseTimeMs": 508,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 368,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "Dupli-Tron 526 | Zero-Knowledge PDF Engine",
           "description": null,
@@ -589,14 +589,14 @@
               "ok": false,
               "status": 404,
               "finalUrl": "https://comscie-it-map.barbph.com/",
-              "durationMs": 490
+              "durationMs": 161
             }
           ],
           "httpStatus": 404,
           "finalUrl": "https://comscie-it-map.barbph.com/",
-          "responseTimeMs": 490,
-          "consecutiveSuccessfulRuns": 593,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 161,
+          "consecutiveSuccessfulRuns": 594,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html",
           "robotsTxtStatus": 404,
           "robotsTxtPresent": false,
@@ -628,14 +628,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://greenforest.barbph.com/",
-              "durationMs": 443
+              "durationMs": 276
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://greenforest.barbph.com/",
-          "responseTimeMs": 443,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 276,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "Powered By Barb The Builder - Forest Edition",
           "description": null,
@@ -676,14 +676,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://nightsky.barbph.com/",
-              "durationMs": 519
+              "durationMs": 425
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://nightsky.barbph.com/",
-          "responseTimeMs": 519,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 425,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "Powered By Barb The Builder - Cosmic Glass",
           "description": null,
@@ -724,14 +724,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://redroses.barbph.com/",
-              "durationMs": 234
+              "durationMs": 393
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://redroses.barbph.com/",
-          "responseTimeMs": 234,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 393,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "Powered By Barb The Builder",
           "description": null,
@@ -772,14 +772,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://joyfulprism.barbph.com/",
-              "durationMs": 444
+              "durationMs": 295
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://joyfulprism.barbph.com/",
-          "responseTimeMs": 444,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 295,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "Powered By Barb The Builder",
           "description": null,
@@ -820,14 +820,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://vines.barbph.com/",
-              "durationMs": 583
+              "durationMs": 330
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://vines.barbph.com/",
-          "responseTimeMs": 583,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 330,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "Powered By Barb The Builder - Graceful Edition",
           "description": null,
@@ -868,14 +868,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://cloudsandstars.barbph.com/",
-              "durationMs": 523
+              "durationMs": 409
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://cloudsandstars.barbph.com/",
-          "responseTimeMs": 523,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 409,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "Powered By Barb The Builder - Perfectly Responsive Cosmic Glass",
           "description": null,
@@ -916,14 +916,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://thelunarosa-sot.barbph.com/",
-              "durationMs": 479
+              "durationMs": 321
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://thelunarosa-sot.barbph.com/",
-          "responseTimeMs": 479,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 321,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "Orbital Data Deck | Luna Rosa Stealth",
           "description": null,
@@ -964,14 +964,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://orangeengine.barbph.com/",
-              "durationMs": 561
+              "durationMs": 381
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://orangeengine.barbph.com/",
-          "responseTimeMs": 561,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 381,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "DATA PARSING ENGINE // BARB THE BUILDER",
           "description": null,
@@ -1012,14 +1012,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://thesecondfloormarketplace.barbph.com/",
-              "durationMs": 463
+              "durationMs": 379
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://thesecondfloormarketplace.barbph.com/",
-          "responseTimeMs": 463,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 379,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "Hey Human | The 2nd Floor",
           "description": null,
@@ -1060,14 +1060,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://theorb.barbph.com/",
-              "durationMs": 483
+              "durationMs": 313
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://theorb.barbph.com/",
-          "responseTimeMs": 483,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 313,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "The Heart — Chaotic Shoreline Edition",
           "description": null,
@@ -1108,14 +1108,14 @@
               "ok": true,
               "status": 200,
               "finalUrl": "https://nohumanconversation.barbph.com/",
-              "durationMs": 524
+              "durationMs": 361
             }
           ],
           "httpStatus": 200,
           "finalUrl": "https://nohumanconversation.barbph.com/",
-          "responseTimeMs": 524,
-          "consecutiveSuccessfulRuns": 594,
-          "lastConfirmedSuccessAt": "2026-12-04T17:59:27.231Z",
+          "responseTimeMs": 361,
+          "consecutiveSuccessfulRuns": 595,
+          "lastConfirmedSuccessAt": "2026-12-05T00:59:09.041Z",
           "contentType": "text/html; charset=UTF-8",
           "title": "Hey Human",
           "description": null,
@@ -1147,8 +1147,8 @@
   },
   "cures": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-04T17:59:31.610Z",
-    "basedOnHealthGeneratedAt": "2026-12-04T17:59:27.231Z",
+    "generatedAt": "2026-12-05T00:59:11.425Z",
+    "basedOnHealthGeneratedAt": "2026-12-05T00:59:09.041Z",
     "policy": {
       "cure": "APPROVAL REQUIRED",
       "publish": "SEPARATE APPROVAL REQUIRED",
@@ -4846,6 +4846,11 @@
       },
       {
         "at": "2026-12-04T17:59:27.231Z",
+        "type": "HEALTH_SCAN",
+        "message": "Scanned 20 properties: 0 thriving, 0 healthy, 0 observing, 16 warning, 4 fault."
+      },
+      {
+        "at": "2026-12-05T00:59:09.041Z",
         "type": "HEALTH_SCAN",
         "message": "Scanned 20 properties: 0 thriving, 0 healthy, 0 observing, 16 warning, 4 fault."
       }
