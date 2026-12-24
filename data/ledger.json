@@ -3264,6 +3264,11 @@
       "at": "2026-12-24T17:45:28.463Z",
       "type": "HEALTH_SCAN",
       "message": "Scanned 20 properties: 0 thriving, 2 healthy, 0 observing, 18 warning, 0 fault."
+    },
+    {
+      "at": "2026-12-24T22:56:25.977Z",
+      "type": "HEALTH_SCAN",
+      "message": "Scanned 20 properties: 2 thriving, 0 healthy, 0 observing, 18 warning, 0 fault."
     }
   ]
 }
